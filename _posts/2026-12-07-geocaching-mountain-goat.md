@@ -2,6 +2,7 @@
 layout: post
 title: Geocaching-Mountain-Goat
 date: 2026-12-07 16:35 -0800
+image: "/assets/img/postMedia/GeocachingMountainGoats/found.jpg"
 ---
 I wanted to share some good news I received recently. Personally exciting to me and my wife.
 
@@ -60,7 +61,7 @@ Then came a notification I was never expecting! A cacher had posted that they ha
 
 He has a new 'leash' but otherwise looks perfect!
 
-![Ms Mountain Goat in beach chair]({{ site.postMedia }}/GeocachingMountainGoats/found.jpg ){: width="200"}
+![Mr Mountain Goat found]({{ site.postMedia }}/GeocachingMountainGoats/found.jpg ){: width="200"}
 
 ## The journey continues...
 
