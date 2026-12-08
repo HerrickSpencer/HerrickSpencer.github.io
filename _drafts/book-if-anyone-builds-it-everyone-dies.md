@@ -9,11 +9,9 @@ tags:
   - nonfiction
   - ai-safety
   - politics
-author: herrick
-stars: 0
+stars: 9
 image: /assets/img/postMedia/bookcovers/if-anyone-builds-it-everyone-dies.jpg
-date: 2026-11-05 00:00 +0000
-date_read: 2026-11-05
+date_read: 2026-06-20
 ---
 
 ## Overview
@@ -40,7 +38,7 @@ The book is both a warning and an appeal to change course: it calls for a seriou
 
 ## My Notes
 
-*[Your thoughts here — some prompts to get you started:]*
+This book seriously scared the shit out of me, and I tend to find no fault in its logic either.
 
 - Which parts of the authors' argument about loss of control feel most convincing, and which depend on assumptions you want to examine?
 - How do Yudkowsky and Soares distinguish today's AI systems from the future superhuman systems they warn about?
@@ -52,4 +50,10 @@ The book is both a warning and an appeal to change course: it calls for a seriou
 
 ## Quotes
 
-*[Add any favourite quotes or passages here.]*
+>“Attempting to solve a problem like that, with the lives of everyone on Earth at stake, would be an insane and stupid gamble that NOBODY SHOULD BE ALLOWED TO TRY.”
+>
+>“Engineers failed at crafting AI, but eventually succeeded in growing it.”
+>
+>“AIs grown in this way do things that their growers did not intend."
+>
+>“There are humans out there who will give AIs power at the first opportunity, and who are already doing so, and who are unlikely to stop as AIs get smarter. Some of them will get even more enthusiastic as the AIs get power, and egg them on twice as hard if they act weird and ominous and mysterious. We doubt it will be hard for AIs in real life to find enthusiastic assistance.”
