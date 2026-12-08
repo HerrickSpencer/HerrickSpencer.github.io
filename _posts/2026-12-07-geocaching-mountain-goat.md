@@ -2,7 +2,17 @@
 layout: post
 title: Geocaching-Mountain-Goat
 date: 2026-12-07 16:35 -0800
-image: "/assets/img/postMedia/GeocachingMountainGoats/found.jpg"
+image: /assets/img/postMedia/GeocachingMountainGoats/found.jpg
+description: Story of a romantic adventure between two geocache trackable mountain goats.
+categories:
+    - Life
+    - Family Lore
+tags:
+    - Adventure
+    - Geocaching
+    - Trackables
+    - Travel
+    - Kilimanjaro
 ---
 I wanted to share some good news I received recently. Personally exciting to me and my wife.
 
@@ -40,7 +50,7 @@ The goal was to have Ms Mountain Goat and Mr Mountain Goat find each other in th
 
 ## The journey begins!
 
-What really happened was that both goats have been on a journey circling the globe on multiple continents!
+What really happened was that both goats have been on a journey circling the globe on multiple continents! They have both hit 5+ continents and traveled 32869.2mi for Mr Mountain goat, and 46369.7mi for Ms Mountain Goat.
 
 Both goats got off to a great start, each soon jumping around for a bit locally, then right off their respective continents into separate areas of Europe. Mr Mountain goat did a brief stint in Bangladesh for fun.
 
