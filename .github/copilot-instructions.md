@@ -47,6 +47,8 @@ Post media goes in `assets/img/postMedia/`. The `postMedia` config value in `_co
 
 ## Post Conventions
 
+For suggestions or edits to blog prose, follow the scoped [blog voice instructions](instructions/blog-voice.instructions.md). Preserve the author's meaning and existing Markdown.
+
 ### Front Matter
 
 All posts use `layout: post`. Common fields:
