@@ -2,8 +2,6 @@
 
 require "date"
 require "jekyll"
-require "json"
-require "net/http"
 require "uri"
 require "yaml"
 
@@ -38,21 +36,6 @@ module LinkedInPublisher
     Post.new(path:, title:, text: truncate(text, url), url:)
   end
 
-  def build_payload(post, author:)
-    {
-      author:,
-      commentary: post.text,
-      visibility: "PUBLIC",
-      distribution: {
-        feedDistribution: "MAIN_FEED",
-        targetEntities: [],
-        thirdPartyDistributionChannels: []
-      },
-      lifecycleState: "PUBLISHED",
-      isReshareDisabledByAuthor: false
-    }
-  end
-
   def published_in_build?(post, build_dir)
     return true if build_dir.to_s.empty?
 
@@ -60,21 +43,16 @@ module LinkedInPublisher
     File.file?(File.join(build_dir, relative_path, "index.html"))
   end
 
-  def publish(post, author:, access_token:, api_version:, endpoint: "https://api.linkedin.com/rest/posts")
-    uri = URI(endpoint)
-    request = Net::HTTP::Post.new(uri)
-    request["Authorization"] = "Bearer #{access_token}"
-    request["Content-Type"] = "application/json"
-    request["Linkedin-Version"] = api_version
-    request["X-Restli-Protocol-Version"] = "2.0.0"
-    request.body = JSON.generate(build_payload(post, author:))
+  def draft_markdown(post)
+    <<~MARKDOWN
+      # LinkedIn draft: #{post.title}
 
-    response = Net::HTTP.start(uri.hostname, uri.port, use_ssl: uri.scheme == "https") do |http|
-      http.request(request)
-    end
-    return response if response.is_a?(Net::HTTPSuccess)
+      **Source:** #{post.url}
 
-    raise "LinkedIn API returned HTTP #{response.code}: #{response.body}"
+      ## Post
+
+      #{post.text}
+    MARKDOWN
   end
 
   def split_front_matter(source)
@@ -103,35 +81,5 @@ module LinkedInPublisher
     raise "Missing required environment variable #{name}" if value.empty?
 
     value
-  end
-end
-
-if $PROGRAM_NAME == __FILE__
-  begin
-    raise "At least one post path is required" if ARGV.empty?
-
-    site_url = LinkedInPublisher.require_env("SITE_URL")
-    author = LinkedInPublisher.require_env("LINKEDIN_AUTHOR_URN")
-    access_token = LinkedInPublisher.require_env("LINKEDIN_ACCESS_TOKEN")
-    api_version = LinkedInPublisher.require_env("LINKEDIN_VERSION")
-    site_build_dir = ENV["SITE_BUILD_DIR"]
-
-    ARGV.each do |path|
-      post = LinkedInPublisher.parse_post(path, site_url:)
-      if post.nil?
-        puts "Skipping #{path}: LinkedIn publishing is disabled"
-        next
-      end
-      unless LinkedInPublisher.published_in_build?(post, site_build_dir)
-        puts "Skipping #{path}: post is not present in the production Jekyll build"
-        next
-      end
-
-      LinkedInPublisher.publish(post, author:, access_token:, api_version:)
-      puts "Published #{path} to LinkedIn: #{post.url}"
-    end
-  rescue StandardError => e
-    warn "LinkedIn publishing failed: #{e.message}"
-    exit 1
   end
 end

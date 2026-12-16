@@ -3,7 +3,7 @@
 require "minitest/autorun"
 require "fileutils"
 require "tmpdir"
-require_relative "../scripts/linkedin_publish"
+require_relative "../scripts/linkedin_post"
 
 class LinkedInPublishTest < Minitest::Test
   def with_post(content)
@@ -44,7 +44,7 @@ class LinkedInPublishTest < Minitest::Test
     end
   end
 
-  def test_can_disable_linkedin_publishing
+  def test_can_disable_linkedin_drafts
     with_post(<<~POST) do |path|
       ---
       title: Example post
@@ -58,7 +58,7 @@ class LinkedInPublishTest < Minitest::Test
     end
   end
 
-  def test_builds_posts_api_payload
+  def test_formats_a_markdown_draft
     post = LinkedInPublisher::Post.new(
       title: "Example",
       text: "Example text",
@@ -66,11 +66,11 @@ class LinkedInPublishTest < Minitest::Test
       path: "example.md"
     )
 
-    payload = LinkedInPublisher.build_payload(post, author: "urn:li:person:123")
+    draft = LinkedInPublisher.draft_markdown(post)
 
-    assert_equal "urn:li:person:123", payload[:author]
-    assert_equal "Example text", payload[:commentary]
-    assert_equal "PUBLISHED", payload[:lifecycleState]
+    assert_includes draft, "# LinkedIn draft: Example"
+    assert_includes draft, "**Source:** https://example.test/posts/example/"
+    assert_includes draft, "Example text"
   end
 
   def test_only_publishes_posts_present_in_the_production_build
