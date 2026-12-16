@@ -2,7 +2,10 @@
     "cSpell.words": [
         "Bujo",
         "Carbonesque",
-        "Sheaffer"
+        "Sheaffer",
+        "superintelligence",
+        "superintelligent"
     ],
-    "editor.tabCompletion": "onlySnippets"
+    "editor.tabCompletion": "onlySnippets",
+    "workspaceKeybindings.jekyllOnF5": true
 }

@@ -94,6 +94,23 @@ Alternatively, you can use the VS Code task from the Command Palette:
 
 This runs with `--drafts --incremental` for faster incremental builds.
 
+To start the server and open the site with **F5** instead of debugging, add this
+shortcut to your VS Code user keybindings (`Preferences: Open Keyboard Shortcuts
+(JSON)`):
+
+```json
+{
+  "key": "f5",
+  "command": "workbench.action.tasks.runTask",
+  "args": "Serve and open site",
+  "when": "config.workspaceKeybindings.jekyllOnF5 && !inDebugMode"
+}
+```
+
+The workspace setting enables the shortcut only for this project. The browser
+opens after Jekyll reports that the server is ready; stop the server in its
+terminal when finished.
+
 ## Writing Posts
 
 - Published posts go in `_posts/` with the naming convention `YYYY-MM-DD-title.md`.

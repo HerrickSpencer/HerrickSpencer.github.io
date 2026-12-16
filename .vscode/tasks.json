@@ -1,10 +1,44 @@
 {
     "version": "2.0.0",
     "tasks": [
-      {
-        "label": "jekyll",
-        "command": "bundle exec jekyll serve --drafts --incremental",
-        "type": "shell"
-      }
+        {
+            "label": "jekyll",
+            "command": "bundle exec jekyll serve --drafts --incremental",
+            "type": "shell",
+            "isBackground": true,
+            "problemMatcher": {
+                "pattern": {
+                    "regexp": "^\\s*(.+):(\\d+):in .*: (.+)$",
+                    "file": 1,
+                    "line": 2,
+                    "message": 3
+                },
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "^.*Generating\\.\\.\\.",
+                    "endsPattern": "^\\s*Server running\\.\\.\\. press ctrl-c to stop\\."
+                }
+            }
+        },
+        {
+            "label": "Open local site",
+            "type": "shell",
+            "command": "xdg-open http://127.0.0.1:4000/",
+            "osx": {
+                "command": "open http://127.0.0.1:4000/"
+            },
+            "windows": {
+                "command": "start http://127.0.0.1:4000/"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "never"
+            }
+        },
+        {
+            "label": "Serve and open site",
+            "dependsOrder": "sequence",
+            "dependsOn": ["jekyll", "Open local site"]
+        }
     ]
-  }
+}
