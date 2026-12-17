@@ -126,8 +126,10 @@ jobs:
           SITE_BUILD_DIR: ${{ runner.temp }}/linkedin-site
         run: |
           bundle exec ruby scripts/linkedin_draft.rb \
-            "$RUNNER_TEMP/new-posts.txt" \
-            "$RUNNER_TEMP/linkedin-drafts"
+            --post-list "$RUNNER_TEMP/new-posts.txt" \
+            --output-dir "$RUNNER_TEMP/linkedin-drafts" \
+            --site-url "$SITE_URL" \
+            --build-dir "$SITE_BUILD_DIR"
 
       - name: Upload LinkedIn draft artifact
         if: steps.posts.outputs.found == 'true'
