@@ -139,3 +139,24 @@ jobs:
           path: ${{ runner.temp }}/linkedin-drafts
           if-no-files-found: warn
           retention-days: 14
+
+      - name: Create social drafts
+        if: steps.posts.outputs.found == 'true'
+        env:
+          SITE_URL: https://HerrickSpencer.github.io
+          SITE_BUILD_DIR: ${{ runner.temp }}/linkedin-site
+        run: |
+          bundle exec ruby scripts/social_drafts.rb \
+            --post-list "$RUNNER_TEMP/new-posts.txt" \
+            --output-dir "$RUNNER_TEMP/social-drafts" \
+            --site-url "$SITE_URL" \
+            --build-dir "$SITE_BUILD_DIR"
+
+      - name: Upload social draft artifact
+        if: steps.posts.outputs.found == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: social-drafts-${{ github.run_id }}
+          path: ${{ runner.temp }}/social-drafts
+          if-no-files-found: warn
+          retention-days: 14
