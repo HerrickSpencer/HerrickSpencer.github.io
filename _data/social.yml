@@ -1,0 +1,15 @@
+# Defaults used by scripts/social_drafts.rb. Per-post overrides live in the
+# `social:` front matter block (see docs/social-publishing.md).
+
+# Suggested subreddits by post category. Always read each subreddit's
+# self-promotion rules before submitting.
+subreddits:
+  DIY: [woodworking, DIY]
+  Programming: [programming, webdev]
+  Technology: [technology]
+  Electronics: [electronics, AskElectronics]
+  Books: [books, suggestmeabook]
+
+# Categories that never get social drafts.
+exclude_categories:
+  - Cancer

@@ -8,3 +8,7 @@ frontmatter.json
 vendor/
 .bundle/
 package-lock.json
+.bundle-vendor/
+.site/
+social-drafts/
+linkedin-drafts/
