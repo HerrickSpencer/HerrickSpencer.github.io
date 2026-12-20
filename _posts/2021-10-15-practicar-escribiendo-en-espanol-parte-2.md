@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Practicar escribiendo en español - parte 2
+description: 'I switched my whole computer to Spanish. Ctrl-A opens the file menu, Ctrl-F does nothing, and I cannot type > or <.'
 date: 2021-10-15 09:33
 author: herrickspencer
 comments: true

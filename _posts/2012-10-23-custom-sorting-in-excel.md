@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Custom Sorting In Excel
+description: 'Excel can sort by something other than alphabet. Here is how to put your data in the order you actually want.'
 date: 2012-10-23 15:48
 author: herrickspencer
 comments: true

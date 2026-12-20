@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'TOW: Vector memory allocation improvements in CPP'
+description: 'Copying an IVector into a std::vector one push_back at a time allocates far more than needed. Two small C++ changes, reserve and emplace_back, fix it.'
 categories:
 - Tip Of The Week
 - Programming

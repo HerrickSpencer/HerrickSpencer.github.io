@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Flat Anna&rsquo;s Trip to Washington State (Near Seattle)
+description: 'A paper cutout of my friend Anna mailed herself across the country, and the Pacific Northwest adventure she had when she arrived.'
 date: 2019-05-15 18:31
 author: herrickspencer
 comments: true

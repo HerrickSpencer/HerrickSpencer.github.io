@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Nano-Nano... is there anybody in there?
+description: 'A working radio built from a single carbon nanotube, 1/10000 the width of a human hair. Yes, really.'
 date: 2007-11-07 14:00
 author: herrickspencer
 comments: true

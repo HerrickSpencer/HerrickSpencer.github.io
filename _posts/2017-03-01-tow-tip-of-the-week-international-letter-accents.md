@@ -1,6 +1,7 @@
 ---
 layout: post
 title: TOW&ndash;Tip of the week = international letter accents!!!
+description: 'Type é, ñ, and other accented letters easily in Windows 10 by adding the US International keyboard and switching with Ctrl+Shift.'
 date: 2017-03-01 22:21
 author: herrickspencer
 comments: true

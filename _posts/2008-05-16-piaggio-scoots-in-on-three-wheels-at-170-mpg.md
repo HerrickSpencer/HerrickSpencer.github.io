@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Piaggio scoots in on three wheels at 170 mpg!
+description: 'A hybrid three-wheeled scooter claiming 170 mpg. Cool machine, questionable rims, and a spare front tire, sort of.'
 date: 2008-05-16 14:03
 author: herrickspencer
 comments: true

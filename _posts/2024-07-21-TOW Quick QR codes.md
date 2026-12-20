@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'TOW: Quick QR Code Creation'
+description: 'No sign-up, no app install: the free QR code generator already built into your browser, and how to use it in seconds.'
 categories:
 - Tip Of The Week
 - Technology

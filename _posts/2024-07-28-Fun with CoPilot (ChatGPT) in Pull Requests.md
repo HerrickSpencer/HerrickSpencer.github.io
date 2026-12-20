@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Fun with CoPilot (ChatGPT) in Pull Requests
+description: 'Bored of writing "Manually tested" on every PR, I asked ChatGPT for poems, Klingon, and leetspeak instead.'
 categories:
 - Programming
 tags:
@@ -76,7 +77,7 @@ A more apt robotic version:
 
 This one the line was real... but I had to add a Dall-E image
 > I forced the failure to make sure we treated the displays as SDR even on an HDR display.
-> ![](/assets/img/postMedia/ChatGPT/PRBugsmash.png){: width="300"}_Then I just put in this generated image_
+> ![Generated bug-smashing image](/assets/img/postMedia/ChatGPT/PRBugsmash.png){: width="300"}_Then I just put in this generated image_
 
 ## Poetic versions
 

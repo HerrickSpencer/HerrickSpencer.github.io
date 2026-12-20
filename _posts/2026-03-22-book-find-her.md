@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Book: Find Her"
+description: 'Lisa Gardner''s thriller, rated 9/10. A page-turner worth staying up for?'
 categories:
   - Books
 tags:

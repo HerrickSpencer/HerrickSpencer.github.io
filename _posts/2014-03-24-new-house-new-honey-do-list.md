@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: New House.. New &lsquo;Honey Do&rsquo; List
+description: 'We bought our first house, and the Honey Do list started right away. Here''s the plan for making the place our own.'
 date: 2014-03-24 12:22
 author: herrickspencer
 comments: true

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Drill and Charger Rack in Fusion 360 w/ Cutlist
+description: 'Fusion 360 can generate a cut list and a fastener count for a woodworking project. Here is a drill rack designed that way.'
 date: 2020-08-08 00:21
 author: herrickspencer
 comments: true

@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Big power button on Raspberry Pi
+description: 'Tired of yanking the power cord? A big inline foot-style push switch turns a Raspberry Pi on and off the easy way.'
 date: 2015-07-09 12:40
 author: herrickspencer
 comments: true

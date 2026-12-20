@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The 7 Stages of Vibe Coding Explained
+description: 'From replacing Stack Overflow with copy-paste to real collaboration with AI agents: seven stages of vibe coding. Where are you on the journey?'
 categories:
 - Programming
 tags:

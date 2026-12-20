@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Rolling woodcart with Panel cutter
+description: 'Scrap lumber everywhere and a shop I kept walking around, so I built a roll-around wood rack with a plywood panel cutter bolted on.'
 date: 2015-09-29 11:21
 author: herrickspencer
 comments: true
@@ -10,7 +11,7 @@ Total cost: ~$530
 
 Since moving into the new house, I've been doing a bunch of woodworking projects, and the amount of clutter has increased accordingly. I came across a free supply of 2x4 & 2x8 that I've stored on the [Shop Dogs]({% post_url 2014-08-20-made-some-shop-dogs %}) I made previously. This takes up a lot of room, and I'm always having to walk around it.  So I decided to look for a way to store this wood, that would be easy to store, and keep out of the way of my working in the shop. After researching different designs, and looking through many a wood working magazine, I came across a nice design for a [wood rack at shop notes](https://www.shopnotes.com/issues/055/extras/roll-around-store-all/) that fits the bill nicely.
 
-![]({{ site.postMedia }}/2015/10/image.png)
+![Roll-around wood storage cart design]({{ site.postMedia }}/2015/10/image.png)
 
 * stores wood on different shelves
 * bins for cut offs and separation of types of pieces

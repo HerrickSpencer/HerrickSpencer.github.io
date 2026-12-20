@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Moving on after two decades at Microsoft
+description: 'After 20 years at Microsoft, I am moving on. Thanks, and a look back at what I learned.'
 categories:
 - Career
 - Software Development

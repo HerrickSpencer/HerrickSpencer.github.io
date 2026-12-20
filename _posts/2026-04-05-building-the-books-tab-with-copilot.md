@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'Building the Books Tab: A Story of AI Collaboration'
+description: 'It started with bad spelling and a stack of books. How Copilot and I built a Books tab for this blog.'
 categories:
 - Programming
 tags:

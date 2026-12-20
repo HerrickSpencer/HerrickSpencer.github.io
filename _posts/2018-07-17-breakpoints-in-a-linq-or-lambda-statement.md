@@ -1,6 +1,7 @@
 ---
 layout: post
 title: TOW-Breakpoints in a LINQ or Lambda statement
+description: 'Think you cannot break on each item inside a LINQ or lambda statement? Visual Studio has quietly let you for years.'
 date: 2018-07-17 18:00
 author: herrickspencer
 categories:

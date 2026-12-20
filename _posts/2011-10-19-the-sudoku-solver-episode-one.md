@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: The Sudoku Solver&hellip;. Episode one
+description: 'A classic Microsoft interview question: how do you check a solved Sudoku, and why are the 3x3 boxes the sneaky part?'
 date: 2011-10-19 19:17
 author: herrickspencer
 comments: true

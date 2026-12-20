@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Beehut part one.. design phase.
+description: 'Black bears kept pestering our hive, so Fiona and I started designing a little hut to keep the bees safe.'
 date: 2016-05-29 12:23
 author: herrickspencer
 comments: true

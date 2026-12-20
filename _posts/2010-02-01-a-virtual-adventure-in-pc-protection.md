@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: A Virtual Adventure in PC protection
+description: 'After a trojan took down my PC, I moved my daily work into a virtual machine. Why I chose Virtual PC over VMware.'
 date: 2010-02-01 11:08
 author: herrickspencer
 comments: true

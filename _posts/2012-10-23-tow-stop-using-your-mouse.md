@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: TOW - Stop using your mouse&hellip;
+description: 'If you think you are just as fast with your mouse, you are not. Learn the keyboard shortcuts that keep your hands where they belong.'
 date: 2012-10-23 15:53
 author: herrickspencer
 comments: true

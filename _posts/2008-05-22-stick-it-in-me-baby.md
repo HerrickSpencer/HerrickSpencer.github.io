@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Stick it in me baby
+description: 'Implanted ID chips, a voice-controlled Media Center, and my itch to build IP-linked gadgets that run the whole house.'
 date: 2008-05-22 23:15
 author: herrickspencer
 comments: true

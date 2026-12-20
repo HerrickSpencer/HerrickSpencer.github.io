@@ -51,7 +51,7 @@ For suggestions or edits to blog prose, follow the scoped [blog voice instructio
 
 ### Front Matter
 
-All posts use `layout: post`. Common fields:
+All posts use `layout: post`. Keep titles plain and put the hook in `description:`. Chirpy renders it as a subtitle under the title and uses it for SEO and social previews (aim for ~100-155 characters). Common fields:
 
 ```yaml
 ---

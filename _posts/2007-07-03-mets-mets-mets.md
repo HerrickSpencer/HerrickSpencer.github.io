@@ -1,6 +1,7 @@
 ---
 layout: post
 title: METS METS METS...
+description: 'My first baseball game in 25 years, a Wright game-winner, and a nerd shirt that deserves its own mention.'
 date: 2007-07-03 16:18
 author: herrickspencer
 comments: true

@@ -1,21 +1,22 @@
 ---
 layout: WPArchive
 title: Building the &lsquo;Ultimate Router Table&rsquo; part two&ndash;and then there were drawers.
+description: 'An oak face frame, soft-close slides, and a pile of tongue-and-groove drawer boxes: the router table cabinet gets its drawers.'
 date: 2015-10-25 22:44
 author: herrickspencer
 comments: true
 categories: [DIY, Woodworking]
 tags: [DIY, Woodworking, Ultimate Router Table]
 ---
-![]({{ site.postMedia }}/2015/10/wp_20151025_002.jpg)
+![Router table cabinet with face frame and drawers]({{ site.postMedia }}/2015/10/wp_20151025_002.jpg)
 
 Last two weekends work involved adding a oak face frame to pretty up the plywood edges at the front of the cabinet, creating all the drawer boxes, installing soft close drawer sliders on the lower drawers, and adding drawer fronts.
 
 ## Face frame – bring on the pretty
 
-![]({{ site.postMedia }}/2015/10/wp_20151017_003.jpg)
+![Oak face frame pieces for the cabinet]({{ site.postMedia }}/2015/10/wp_20151017_003.jpg)
 Due to the glue up of the face front oak pieces, this took most of the first weekend… just twiddling my thumbs waiting for one piece to dry
-![]({{ site.postMedia }}/2015/10/wp_20151018_002.jpg){: .left}
+![Face frame assembly in progress]({{ site.postMedia }}/2015/10/wp_20151018_002.jpg){: .left}
 Before adding all the rest of the face pieces…
 
 ## Drawer and drawer faces

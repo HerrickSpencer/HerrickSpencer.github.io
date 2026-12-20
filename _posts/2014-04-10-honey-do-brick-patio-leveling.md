@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: "Honey Do Brick Patio Leveling"
+description: 'A prybar, a trowel, some utility sand, and a mallet: how I leveled the brick patio at our new house.'
 date: 2014-04-10
 author: herrickspencer
 comments: true

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Book: All the Light We Cannot See"
+description: 'Anthony Doerr''s historical fiction, rated 8/10.'
 categories:
   - Books
 tags:

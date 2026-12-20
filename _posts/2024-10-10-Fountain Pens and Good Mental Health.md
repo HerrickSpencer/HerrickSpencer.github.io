@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to spend $1000 on fountain pens to save your life
+description: 'From a childhood calligraphy set to a pen collection: how fountain pens and journaling help me air out my emotions before they deal with me.'
 categories:
 - Life
 tags:

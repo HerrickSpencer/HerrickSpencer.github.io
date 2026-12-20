@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Router table updates We have a TOP!
+description: 'MDF, birch ply, mitered oak banding, and a precision aluminum plate: the ultimate router table finally gets its top.'
 date: 2018-02-11 02:08
 author: herrickspencer
 comments: true

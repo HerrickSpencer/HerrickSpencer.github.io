@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Local Models for AI Development
+description: 'Can a local model replace cloud coding agents? First notes on machine specs, model size and GPU VRAM.'
 categories:
 - Software Development
 - Technology

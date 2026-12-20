@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Book: The Subtle Art of Not Giving a F***"
+description: 'Mark Manson''s counterintuitive self-help bestseller, rated 4/10. Is it worth caring about?'
 categories:
   - Books
 tags:

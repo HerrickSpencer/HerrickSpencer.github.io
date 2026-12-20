@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "TOW: Protocol launch button that keeps icon/appname updated!"
+description: 'What if the user changed which app handles a protocol? Here is how to show the right icon and name on your launch button in a WinUI or UWP app.'
 categories:
   - Programming
 tags:

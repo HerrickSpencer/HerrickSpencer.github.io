@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Under Siege in a Trojan (Virus) War!
+description: 'A fake antivirus popup took over my home PC for 24 hours. Here are the symptoms I found and what I tried to fix them.'
 date: 2010-01-28 15:06
 author: herrickspencer
 comments: true

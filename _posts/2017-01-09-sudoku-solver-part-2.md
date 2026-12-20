@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Sudoku Solver&ndash;Part 2
+description: 'Six years later, my event-based Sudoku solver gets a revisit, plus the clever solutions colleagues and visitors offered.'
 date: 2017-01-09 00:52
 author: herrickspencer
 comments: true

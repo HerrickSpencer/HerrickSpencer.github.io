@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Book: How We Got to Now"
+description: 'Steven Johnson on six innovations that made the modern world, rated 9/10.'
 categories:
   - Books
 tags:

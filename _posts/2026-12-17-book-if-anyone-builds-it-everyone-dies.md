@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Book: If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All"
+description: 'Yudkowsky and Soares on AI risk, rated 9/10. Are they right?'
 categories:
   - Books
 tags:

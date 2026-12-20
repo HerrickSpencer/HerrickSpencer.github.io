@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Visual Studio extensions of the week
+description: 'A few Visual Studio extensions I now cannot work without, from resource strings to JSON classes.'
 date: 2021-04-20 15:48
 author: herrickspencer
 comments: true

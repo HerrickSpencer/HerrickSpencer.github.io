@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'Book: Candide'
+description: 'Voltaire''s short philosophical satire, rated 9/10. Is this really the best of all possible worlds?'
 categories:
 - Books
 tags:

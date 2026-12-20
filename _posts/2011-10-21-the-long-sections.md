@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: The Long Sections
+description: 'I''ve wanted to hike Vermont''s 272-mile Long Trail since I was a kid. I''m doing it in sections, starting with the first 10 miles.'
 date: 2011-10-21 17:39
 author: herrickspencer
 comments: true

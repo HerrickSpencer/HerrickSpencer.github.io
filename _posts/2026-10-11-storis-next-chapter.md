@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Storis: Next Chapter of the Journey"
+description: 'I have joined STORIS as a Senior Staff Software Engineer. Here is why I am excited.'
 date: 2026-09-14 15:23 -0700
 image: "/assets/img/postMedia/STORIS.png"
 categories:

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'TOW: Access Commandline from OOBE aka Windows Setup'
+description: 'Stuck in Windows setup and need a command prompt? One keyboard shortcut opens it.'
 categories:
 - Tip Of The Week
 tags:

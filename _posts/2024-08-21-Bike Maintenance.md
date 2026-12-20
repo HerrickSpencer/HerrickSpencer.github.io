@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Bike Maintenance
+description: 'Which bike repair tools are worth buying for life, and which cheap ones do the job? A starter list and some advice on buying only what you need.'
 categories:
   - DIY
 tags:

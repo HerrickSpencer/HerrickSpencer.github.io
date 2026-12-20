@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: TOW &ndash; PowerShell Shortcuts and Aliases
+description: 'Aliases cut typing the same way CD shortened CHDIR. Here''s how to look up and use PowerShell aliases to save keystrokes.'
 date: 2013-08-28 10:23
 author: herrickspencer
 comments: true

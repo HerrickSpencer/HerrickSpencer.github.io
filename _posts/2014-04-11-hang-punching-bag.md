@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: "Honey Do: Punch the Fatty. (Hang 'em High)"
+description: 'With worn-out knees and no treadmill for me, I hung a punching bag in the new house. Here''s how it went up.'
 date: 2014-04-11 13:02
 author: herrickspencer
 comments: true

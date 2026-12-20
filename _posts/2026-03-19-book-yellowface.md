@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Book: Yellowface"
+description: 'R.F. Kuang''s sharp literary satire, rated 7.5/10.'
 categories:
   - Books
 tags:

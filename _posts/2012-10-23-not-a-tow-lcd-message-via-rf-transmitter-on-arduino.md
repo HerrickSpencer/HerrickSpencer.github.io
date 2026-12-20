@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Not a TOW - LCD message via RF transmitter on Arduino
+description: 'An intranet site, an RF transmitter, and an Arduino turn a cube-edge LCD into a wireless message board (with usernames logged).'
 date: 2012-10-23 15:52
 author: herrickspencer
 comments: true
