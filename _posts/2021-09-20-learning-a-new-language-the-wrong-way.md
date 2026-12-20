@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Learning a new language... the wrong way.
+description: 'Years of Duolingo got me to hello and goodbye. A demoralizing language exchange made me rethink how I learn Spanish.'
 date: 2021-09-20 16:17
 author: herrickspencer
 comments: true

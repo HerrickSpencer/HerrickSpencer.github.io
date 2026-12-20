@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Ergonomic Desks (ver 1.0 and 2.0)
+description: 'One L-shaped desk built like a tank, and a second with better-looking legs for my wife. Here are both ergonomic desks.'
 date: 2015-12-30 00:14
 author: herrickspencer
 comments: true

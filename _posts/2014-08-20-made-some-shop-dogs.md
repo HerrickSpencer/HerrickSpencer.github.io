@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Made some &lsquo;Shop Dogs&rsquo;
+description: 'Folding, wall-hanging sawhorses that held a couple hundred pounds with no trouble, built for my new woodworking workbench.'
 date: 2014-08-20 18:28
 author: herrickspencer
 comments: true

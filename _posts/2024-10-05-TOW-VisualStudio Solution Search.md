@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'TOW: Visual Studio Solution Search case sensitivity'
+description: 'Searching for "OCR" found nothing, but "Ocr" did. Why Visual Studio solution search is sometimes case-sensitive, and an easier way to find files.'
 categories:
 - Tip Of The Week
 - Programming

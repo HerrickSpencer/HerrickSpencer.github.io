@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'AI: The ROI of Hiring Seniors vs CS Grads Has Changed'
+description: 'Working with AI felt like being promoted to mentor. Why deep experience matters more, not less, with AI agents.'
 categories:
 - Software Development
 - Technology

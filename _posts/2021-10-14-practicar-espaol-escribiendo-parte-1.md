@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Practicar espa&ntilde;ol escribiendo&ndash;parte 1
+description: 'Estoy escribiendo más en español para mejorar mi vocabulario. Practice post: writing in Spanish and learning from my mistakes.'
 date: 2021-10-14 22:48
 author: herrickspencer
 comments: true

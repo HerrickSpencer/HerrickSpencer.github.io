@@ -1,6 +1,7 @@
 ---
 layout: post
 title: TOW&ndash;C# Pattern matching-syntactic sugar
+description: 'Think you cannot break on each item inside a LINQ or lambda statement? Visual Studio has quietly let you for years.'
 date: 2018-02-26 10:42
 author: herrickspencer
 comments: true

@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Bing Maps&hellip; sans mouse. (aka keyboard shortcuts)
+description: 'Scroll and zoom Bing and Google Maps without touching the mouse. A handy list of keyboard shortcuts for map fans.'
 date: 2012-10-23 14:47
 author: herrickspencer
 comments: true

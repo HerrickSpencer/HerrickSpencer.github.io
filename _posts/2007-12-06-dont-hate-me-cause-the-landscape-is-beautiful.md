@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Don't hate me cause the landscape is beautiful
+description: 'A line from a poem in an Ansel Adams letter stuck with me, and it says a lot about why hiking is my kind of church.'
 date: 2007-12-06 11:15
 author: herrickspencer
 comments: true

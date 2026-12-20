@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: BeeHut part 2
+description: 'The beehut is finished, the bees love it, and there have been no more bear attacks. Here is how it turned out.'
 date: 2016-11-06 17:15
 author: herrickspencer
 comments: true

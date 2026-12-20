@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: TOW - OneNote... Use it.
+description: 'I went from Golden Section Notes to OneNote to jot down quick details, and a teammate''s tip says you should too.'
 date: 2012-10-23 16:02
 author: herrickspencer
 comments: true

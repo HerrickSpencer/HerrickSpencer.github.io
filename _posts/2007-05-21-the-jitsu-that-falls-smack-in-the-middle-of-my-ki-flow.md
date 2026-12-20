@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Jitsu that falls smack in the middle of my Ki Flow.
+description: 'An 8:15 PM class, a pile of work swag, and a restless itch to stop watching life happen and start doing things again.'
 date: 2007-05-21 18:21
 author: herrickspencer
 comments: true

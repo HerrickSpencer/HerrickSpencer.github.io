@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Book: Careless People"
+description: 'Sarah Wynn-Williams''s inside memoir of Facebook, rated 9/10.'
 categories:
   - Books
 tags:

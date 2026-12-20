@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Column Selection in Visual Studio
+description: 'Hold Alt and select text in Visual Studio to grab a column instead of rows. A rarely needed trick that''s great when you need it.'
 date: 2012-10-23 15:59
 author: herrickspencer
 comments: true
@@ -25,7 +26,7 @@ In Visual Studio, the method is quite simple…
 - Mouse method: hold Alt key, select text.
 - Keyboard method: hold Shift-Alt, use arrows to select text.
 
-![]({{ site.postMedia }}/2012/10/clip_image0011.png){: width="561" height="850"}
+![Visual Studio screenshot showing a column of text selected with Alt]({{ site.postMedia }}/2012/10/clip_image0011.png){: width="561" height="850"}
 
 It is so simple you will be surprised you never accidentally hit upon it yourself and deleted half your function in less than one system interrupt tick. (Ctrl-Z, try again)
 

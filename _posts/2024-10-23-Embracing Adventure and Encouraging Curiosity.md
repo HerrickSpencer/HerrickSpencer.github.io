@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Embracing Adventure and Encouraging Curiosity
+description: 'A lonely summer on a Vermont hay farm, a tall silo, and a fear of heights: the story I told at my Granny''s funeral about who she was.'
 excerpt: 'Granny’s Wisdom: The 70'' high farm silo climbing story.'
 categories:
 - Life

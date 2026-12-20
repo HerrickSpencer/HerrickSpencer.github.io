@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Book: The Dutch House"
+description: 'Ann Patchett''s literary novel about a house and the family it shaped, rated 8/10.'
 categories:
   - Books
 tags:

@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Building the &lsquo;Ultimate Router Table&rsquo; part three&ndash;custom drawer pulls and bit drawers
+description: 'My new drawers had no pulls and I could not open them. So I routed custom oak pulls from leftover wood.'
 date: 2015-11-01 20:34
 author: herrickspencer
 comments: true

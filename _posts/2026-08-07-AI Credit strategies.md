@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Cut AI Credit Usage by 5–20× Without Losing Productivity
+description: 'My unlimited month would have cost $5,000 at current pricing. Simple workflow changes that cut AI credit burn.'
 categories:
 - Software Development
 - Technology

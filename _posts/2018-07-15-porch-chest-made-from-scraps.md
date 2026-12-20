@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Porch chest made from scraps
+description: 'A sketch taped to the fridge, a day in the shop, and nothing but scrap wood: a porch chest for my gardening tools.'
 date: 2018-07-15 11:09
 author: herrickspencer
 comments: true

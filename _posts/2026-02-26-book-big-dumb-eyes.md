@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Book: Big Dumb Eyes"
+description: 'Nate Bargatze''s memoir-meets-comedy book, rated 6/10.'
 categories:
   - Books
 tags:

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Book: Animal Farm"
+description: 'George Orwell''s 112-page political satire, rated 8/10. Why this barnyard allegory still bites.'
 categories:
   - Books
 tags:

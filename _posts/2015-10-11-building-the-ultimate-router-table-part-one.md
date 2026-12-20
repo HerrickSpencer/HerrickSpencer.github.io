@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Building the &lsquo;Ultimate Router Table&rsquo; part one
+description: 'Tired of clamping a router under plywood every time I needed a router table, I started building a proper cabinet from plans.'
 date: 2015-10-11 21:45
 author: herrickspencer
 comments: true

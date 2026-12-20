@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Fixing a bouncy deck stair, and adding fluted risers
+description: 'Our deck stairs bounced like a trampoline and you could see straight through them. Here''s how I fixed that and added fluted risers.'
 date: 2014-07-26 23:24
 author: herrickspencer
 comments: true

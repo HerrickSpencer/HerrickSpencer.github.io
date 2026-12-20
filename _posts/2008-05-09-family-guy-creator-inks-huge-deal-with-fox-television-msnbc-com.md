@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Family Guy creator inks huge deal with Fox
+description: 'Seth MacFarlane just landed $100M for four years of work, making him TV''s best-paid writer. Here''s my reaction.'
 date: 2008-05-09 19:20
 categories: [Entertainment]
 tags: [Family Guy]

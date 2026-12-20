@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'TOW: AI Task Flow Demonstration with GitHub CoPilot'
+description: 'Prompt-inception: a structured task flow that gets GitHub Copilot to plan before it codes.'
 categories:
 - Programming
 tags:

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Jekyll sites with Node and ExpressJS to Authenticate users! (Part 1)
+description: 'Can a static Jekyll site keep family stories private and still let members add their own? Here is the Node and ExpressJS plan I started with.'
 categories:
 - Programming
 tags:

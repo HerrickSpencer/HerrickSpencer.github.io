@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'Book: A Mathematician''s Lament'
+description: 'Paul Lockhart on how school ruins math, rated a perfect 10/10.'
 categories:
 - Books
 tags:

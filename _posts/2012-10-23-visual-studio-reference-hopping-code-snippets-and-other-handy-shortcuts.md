@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: Visual Studio &ndash; Reference hopping, code snippets, and other handy shortcuts
+description: 'Jump between highlighted references and use code snippets in Visual Studio, two features I bet you rarely touch.'
 date: 2012-10-23 15:54
 author: herrickspencer
 comments: true

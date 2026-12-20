@@ -1,6 +1,7 @@
 ---
 layout: WPArchive
 title: "Honey Do: Garage Door Opener x 2"
+description: 'Our double-height garage had two doors and only one opener, with rails hanging from angle iron. Here''s how I added the second.'
 date: 2014-04-11 13:25
 author: herrickspencer
 comments: true

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'TOW: Sweet and Sticky Scrolling in Visual Studio and Code'
+description: 'Lost in a huge nested C++ file? Sticky Scroll pins the scope you are in to the top of the editor, but it is off by default. Here is how to enable it.'
 date: 2024-10-16
 categories: [Tip Of The Week, Programming]
 tags: [Tip Of The Week, Visual Studio, Visual Studio Code]

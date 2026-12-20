@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 2024 Cyber Blackout! Who pressed the enter key!?
+description: 'One faulty CrowdStrike update crashed Windows machines worldwide. What happened, who was hit, and my hot take.'
 categories:
 - Technology
 tags:

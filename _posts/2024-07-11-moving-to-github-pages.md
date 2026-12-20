@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Moving to GitHub Pages
+description: 'Moving my WordPress blog to Jekyll and GitHub Pages: re-learning Jekyll, fixing converted posts, and new content on the way.'
 date: 2024-07-11 17:24 -0700
 image: /assets/img/github-mark-white.svg
 ---

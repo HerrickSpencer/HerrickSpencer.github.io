@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'Building StrikeAlert: An AI-Assisted Options Trading App from Scratch'
+description: 'What if an app tapped you on the shoulder when an options setup appeared? Building StrikeAlert with AI, layer by layer.'
 categories:
 - Programming
 tags:

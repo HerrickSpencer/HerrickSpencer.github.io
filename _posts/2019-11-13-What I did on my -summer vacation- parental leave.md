@@ -1,6 +1,7 @@
 ---
 layout: post
 title: What I did on my <s>summer vacation</s> parental leave.
+description: 'Parental leave is not a vacation. I set a vast list of goals, and here is the reading, violin, and gaming that actually happened.'
 date: 2019-11-13 15:11
 author: herrickspencer
 comments: true
